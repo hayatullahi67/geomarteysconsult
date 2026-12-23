@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    @apply bg-white font-sans text-slate-800 antialiased;
+  }
+
+  ::selection {
+    background: rgba(26, 102, 232, 0.18);
+    color: #071f44;
+  }
+}
+
+@layer utilities {
+  .text-gradient-light {
+    background: linear-gradient(100deg, #2b7fff 10%, #34d399 95%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-mesh {
+    background-color: #071f44;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 80% 15%, rgba(26, 102, 232, 0.32), transparent 60%),
+      radial-gradient(ellipse 60% 60% at 15% 85%, rgba(13, 158, 99, 0.24), transparent 65%),
+      linear-gradient(135deg, #071f44 0%, #0a3560 55%, #064e3b 100%);
+  }
+
+  .hero-grid-pattern {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse at center, black, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black, transparent 80%);
+  }
+
+  .marquee-wrapper:hover .animate-marquee {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
