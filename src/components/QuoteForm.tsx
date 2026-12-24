@@ -133,7 +133,7 @@ export default function QuoteForm({ selectedService, onServiceChange, onShowToas
 
       setStatus({
         type: 'ok',
-        text: `Thank you, ${name}! Your quote request has been sent to ${SITE.email}. When our team replies, it will go straight to ${email}.`,
+        text: `Thank you, ${name}! Your quote request has been sent to  izeze.ovie@fupre.edu.ng. When our team replies, it will go straight to ${email}.`,
       });
       setFields(INITIAL_FIELDS);
       onShowToast('Quote request sent successfully');
